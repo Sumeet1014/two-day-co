@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*::selection {
+    color: white;
+    background-color: #000;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background-color: #f7f7f7;
+}
+
+/* ---------------- NAV ---------------- */
+
+#nav {
+    width: 100%;
+    z-index: 99;
+    display: flex;
+    align-items: center;          /* FIXED */
+    justify-content: space-between;
+    padding: 25px;
+}
+
+
+
+#nav #nav-part2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+#links {
+    padding: 10px;
+}
+
+#nav-part1{
+
+    /*background-color: red;*/
+    height: 82px;
+    overflow: hidden;
+}
+#nav-part1 svg{
+    display: block;
+
+}
+
+#nav-part2 #links a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #000;                  /* FIXED */
+    font-weight: 500;
+    font-size: 14px;
+    margin: 0 20px;
+}
+
+#icons {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #f7f7f7;
+}
+
+#nav-part2 #icons img {
+    font-size: 18px;
+    margin: 0 20px;
+    font-weight: 100;
+}
+
+/* ---------------- CURSOR ---------------- */
+
+#cursor {
+    height: 150px;
+    width: 150px;
+    background-color: rgba(239, 109, 166, 0.78);
+    border-radius: 50%;
+    position: fixed;
+    transform: translate(-50%, -50%) scale(0);
+}
+
+/* ---------------- PAGE 1 ---------------- */
+
+#page1 {
+    min-height: 100vh;
+    position: relative;
+    width: 100%;
+    padding: 0 2vw;
+    padding-top: 18vh;            /* FIXED */
+}
+
+#page1 h1 {
+    font-size: 15.8vw;
+    text-transform: uppercase;
+    font-family: futura;
+    line-height: 14vw;
+    letter-spacing: -8px;
+}
+
+/* ---------------- VIDEO ---------------- */
+
+#video-container {
+    height: 100vh;
+    width: 100%;
+    background: #322a2a;
+    margin-top: 1vw;
+    position: relative;
+}
+
+#video-container video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#video-container #play {
+    padding: 3vw 2.2vw;
+    background: black;
+    color: white;
+    font-size: 1.5vw;
+    position: fixed;
+    text-transform: uppercase;
+    font-family: futura;
+    border-radius: 50%;
+    opacity: 0;
+    scale: 0;
+}
+
+/* ---------------- PAGE 2 ---------------- */
+
+#page2 {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3vw 1vw;
+    justify-content: space-between;
+}
+
+#page2 .elem {
+    height: 100%;
+    width: 32%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#page2 .elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.1;
+}
+
+#page2 .elem .dets {
+    height: 50px;
+    border-radius: 50px;
+    width: 80%;
+    position: absolute;
+    z-index: 9;
+    background-color: #d026d6;
+}
+
+#page2 .elem .dets:hover {
+    height: 200px;
+}
+
+/* ---------------- PAGE 3 ---------------- */
+
+#page3 {
+    min-height: 120vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child {
+    height: 54vh;
+    width: 38%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.child img {
+    height: 100%;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+#footer {
+    width: 100%;
+    background-color: #f7f7f7;
+    padding: 8vw 3vw 3vw;
+    border-top: 1px solid #ddd;
+}
+
+/* Top section */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5vw;
+}
+
+/* Footer columns */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6vw;
+}
+
+.footer-col h4 {
+    font-size: 0.9vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1vw;
+    color: #000;
+}
+
+.footer-col a {
+    text-decoration: none;
+    font-size: 0.9vw;
+    color: #000;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.footer-col a:hover {
+    opacity: 1;
+}
+
+/* Center column */
+.footer-center {
+    text-align: center;
+    max-width: 30vw;
+}
+
+.footer-center h2 {
+    font-size: 2.5vw;
+    line-height: 2.2vw;
+    font-weight: 900;
+    margin-bottom: 1.5vw;
+}
+
+.footer-center p {
+    font-size: 0.9vw;
+    line-height: 1.4vw;
+    opacity: 0.6;
+}
+
+/* Bottom section */
+.footer-bottom {
+    margin-top: 6vw;
+    padding-top: 2vw;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 0.8vw;
+    opacity: 0.5;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2vw;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 0.8vw;
+    color: #000;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 600px) {
+
+    #page1 {
+        min-height: 70vh;
+        padding: 0 3vw;
+        padding-top: 25vh;
+    }
+
+    #page1 h1 {
+        font-size: 15.5vw;
+        letter-spacing: -3px;
+    }
+
+    #video-container {
+        height: 25vh;
+        margin-top: 3vw;
+    }
+
+    #video-container #play {
+        padding: 9.5vw 7.2vw;
+        font-size: 4.5vw;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        opacity: 1;
+        scale: 1;
+        transform: translate(-50%, -50%);
+    }
+
+    #page2 {
+        flex-direction: column;
+        padding: 5vw 3vw;
+    }
+
+    #page2 .elem {
+        width: 100%;
+        margin-bottom: 3vh;
+    }
+
+    #page2 .elem .dets {
+        height: 40px;
+    }
+    #page3 {
+        min-height: 120vh;
+        width: 100%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+
+    .child {
+        height: 54vh;
+        width: 88vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15vw;
+    }
+
+    .child img {
+        height: 100%;
+    }
+    #nav {
+        width: 100%;
+        z-index: 99;
+        display: flex;
+        align-items: center;          /* FIXED */
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+
+
+    #nav #nav-part2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    #links {
+        padding: 10px;
+        display: none;
+    }
+
+    #nav-part1{
+
+        /*background-color: red;*/
+        height: 67px;
+        overflow: hidden;
+    }
+    #nav-part1 svg{
+        display: block;
+        height: 67px;
+        width: 80px;
+    }
+    #nav #twogoodlogo{
+        height: 40px;
+        margin-left: -20px;
+    }
+
+
+    #icons {
+        padding: 7px;
+        border-radius: 50px;
+        background-color: #f7f7f7;
+    }
+
+    #nav-part2 #icons img {
+        font-size: 18px;
+        margin: 0 20px;
+        font-weight: 100;
+    }
+
+
+        #footer {
+            padding: 15vw 5vw 6vw;
+        }
+
+        .footer-top {
+            flex-direction: column;
+            align-items: center;
+            gap: 8vw;
+        }
+
+        .footer-col {
+            align-items: center;
+        }
+
+        .footer-col h4 {
+            font-size: 3.2vw;
+            margin-bottom: 2vw;
+        }
+
+        .footer-col a {
+            font-size: 3vw;
+        }
+
+        .footer-center {
+            max-width: 100%;
+        }
+
+        .footer-center h2 {
+            font-size: 7vw;
+            line-height: 6.5vw;
+            margin-bottom: 4vw;
+        }
+
+        .footer-center p {
+            font-size: 3vw;
+            line-height: 4.2vw;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            flex-direction: column;
+            gap: 3vw;
+            margin-top: 10vw;
+        }
+
+        .footer-bottom p,
+        .footer-links a {
+            font-size: 2.8vw;
+        }
+
+}
